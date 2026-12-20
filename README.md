@@ -1,2 +1,2 @@
 # flora-care
-A responsive web application dedicated to plant care, offering watering schedules, sunlight guides , and troubleshooting tips for indoor and outdoor flora.
+🌱 FloraCare — A clean, responsive plant companion web interface designed for plant identification, disease diagnosis, care tracking, and AI-assisted gardening. Built with semantic HTML5, modern CSS, and Google Fonts (Poppins).
